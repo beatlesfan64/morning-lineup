@@ -8,7 +8,7 @@
     <copyright>2018-2026 CNN</copyright>
     <description>Monday through Friday get up to speed on the biggest headlines of the day with 5 Things. On Saturdays, get a break for your ears with good news from 5 Good Things. And at noon and Sundays, we take you beyond the headlines to help make sense of what everyone is talking about in politics and beyond with One Thing.</description>
     <image>
-      <url>https://megaphone-images.spotifycdn.com/podcasts/0db83e9e-4758-11ee-9491-57121f88514e/image/1ff583f9440cb17434b6dcbadaf8a075.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</url>
+      <url>https://megaphone-images.spotifycdn.com/podcasts/0db83e9e-4758-11ee-9491-57121f88514e/image/1ff583f9440cb17434b6dcbadaf8a075.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</url>
       <title>CNN 5 Things</title>
       <link>https://cnn.com/audio/podcasts/5-things</link>
     </image>
@@ -24,10 +24,46 @@
       <itunes:name>CNN</itunes:name>
       <itunes:email>podcasts@cnn.com</itunes:email>
     </itunes:owner>
-    <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/0db83e9e-4758-11ee-9491-57121f88514e/image/1ff583f9440cb17434b6dcbadaf8a075.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"/>
+    <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/0db83e9e-4758-11ee-9491-57121f88514e/image/1ff583f9440cb17434b6dcbadaf8a075.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"/>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
+    <item>
+      <title>Trump Turns Up His Fed Pressure Campaign</title>
+      <description>A key aide of President Donald Trump hits up the email inboxes of the Federal Reserve’s Board of Governors urging them to lower rates ahead of the body’s monthly meeting. The Supreme Court hears oral arguments in an immigration case that could have ramifications for Trump’s mass deportation strategy. It’s not flu, it’s not Covid...so what is it? Israeli Prime Minister Benjamin Netanyahu’s political rival moves one step closer to unseating him. And an iconic skyscraper in Saudia Arabia’s capital comes under fire.
+Learn more about your ad choices. Visit podcastchoices.com/adchoices</description>
+      <pubDate>Wed, 09 Dec 2026 16:45:00 -0000</pubDate>
+      <itunes:title>Trump Turns Up His Fed Pressure Campaign</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>CNN Podcasts</itunes:author>
+      <itunes:subtitle/>
+      <itunes:summary>A key aide of President Donald Trump hits up the email inboxes of the Federal Reserve’s Board of Governors urging them to lower rates ahead of the body’s monthly meeting. The Supreme Court hears oral arguments in an immigration case that could have ramifications for Trump’s mass deportation strategy. It’s not flu, it’s not Covid...so what is it? Israeli Prime Minister Benjamin Netanyahu’s political rival moves one step closer to unseating him. And an iconic skyscraper in Saudia Arabia’s capital comes under fire.
+Learn more about your ad choices. Visit podcastchoices.com/adchoices</itunes:summary>
+      <content:encoded>
+        <![CDATA[<p><br>A key aide of President Donald Trump hits up the email inboxes of the Federal Reserve’s Board of Governors urging them to lower rates ahead of the body’s monthly meeting. The Supreme Court hears oral arguments in an immigration case that could have ramifications for Trump’s mass deportation strategy. It’s not flu, it’s not Covid...so what is it? Israeli Prime Minister Benjamin Netanyahu’s political rival moves one step closer to unseating him. And an iconic skyscraper in Saudia Arabia’s capital comes under fire.</p><p> </p><p>Learn more about your ad choices. Visit <a href="https://podcastchoices.com/adchoices">podcastchoices.com/adchoices</a></p>]]>
+      </content:encoded>
+      <itunes:duration>461</itunes:duration>
+      <guid isPermaLink="false"><![CDATA[a95bb514-b04d-11f0-b754-2bd800709688]]></guid>
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY5452073106.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Microsoft Calls for New Limits on Dangerous AI Capabilities</title>
+      <description>Congress is staring down a deadline to fund the federal government, but remains divided on a short-term funding plan. A DOJ indictment reveals alleged scheme to get Nvidia chips to China. The Supreme Court weighs third-country deportation policy. Microsoft’s CEO says AI systems have started communicating with one another in their own language that humans can’t understand. And a community in Arizona is stepping up to bring Christmas cheer to an 11-year-old who was diagnosed with cancer.
+Learn more about your ad choices. Visit podcastchoices.com/adchoices</description>
+      <pubDate>Wed, 09 Dec 2026 12:17:00 -0000</pubDate>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>CNN Podcasts</itunes:author>
+      <itunes:subtitle/>
+      <itunes:summary>Congress is staring down a deadline to fund the federal government, but remains divided on a short-term funding plan. A DOJ indictment reveals alleged scheme to get Nvidia chips to China. The Supreme Court weighs third-country deportation policy. Microsoft’s CEO says AI systems have started communicating with one another in their own language that humans can’t understand. And a community in Arizona is stepping up to bring Christmas cheer to an 11-year-old who was diagnosed with cancer.
+Learn more about your ad choices. Visit podcastchoices.com/adchoices</itunes:summary>
+      <content:encoded>
+        <![CDATA[<p>
+Congress is staring down a deadline to fund the federal government, but remains divided on a short-term funding plan. A DOJ indictment reveals alleged scheme to get Nvidia chips to China. The Supreme Court weighs third-country deportation policy. Microsoft’s CEO says AI systems have started communicating with one another in their own language that humans can’t understand. And a community in Arizona is stepping up to bring Christmas cheer to an 11-year-old who was diagnosed with cancer.</p><p> </p><p>Learn more about your ad choices. Visit <a href="https://podcastchoices.com/adchoices">podcastchoices.com/adchoices</a></p>]]>
+      </content:encoded>
+      <itunes:duration>610</itunes:duration>
+      <guid isPermaLink="false"><![CDATA[041619f4-b04e-11f0-adaa-730996073717]]></guid>
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY7576504382.mp3" length="0" type="audio/mpeg"/>
+    </item>
     <item>
       <title>DOJ Indicts Three Over Smuggled Nvidia Chips</title>
       <description>Three people are facing federal charges in a scheme to funnel Nvidia’s advanced AI chips into China. House and Senate Republicans are at odds over competing government funding plans. One man’s death is raising concerns about a meat allergy. Germany’s far-right party shatters a political firewall for the first time  since World War II. And, the visionary behind “The Dark Knight Returns” and “300" has died.
@@ -95,40 +131,6 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</itunes:sum
       <itunes:duration>589</itunes:duration>
       <guid isPermaLink="false"><![CDATA[5d56c8a2-b04d-11f0-a7a7-d368d3494ea3]]></guid>
       <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY4615456001.mp3" length="0" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>How TikTok is Helping to Pay for Trump’s DC Renovations</title>
-      <description>President Donald Trump has promised taxpayers wouldn’t be on the hook for renovation projects around Washington, DC – and instead the funds are coming from an unexpected source: legal settlements. In a first-of-its-kind trial, a US special forces soldier will appear in court for allegedly betting on an operation he was involved in. CNN questions Iran’s Foreign Ministry spokesperson in Tehran as a US fighter jet is brought down by friendly fire. A top medical group tries to clear up confusion over what qualifies as a measles death. And we’ll tell you who was – and wasn’t – nominated for Golden Globes this year.&amp;nbsp;
-Learn more about your ad choices. Visit podcastchoices.com/adchoices</description>
-      <pubDate>Mon, 07 Dec 2026 16:45:00 -0000</pubDate>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:author>CNN Podcasts</itunes:author>
-      <itunes:subtitle/>
-      <itunes:summary>President Donald Trump has promised taxpayers wouldn’t be on the hook for renovation projects around Washington, DC – and instead the funds are coming from an unexpected source: legal settlements. In a first-of-its-kind trial, a US special forces soldier will appear in court for allegedly betting on an operation he was involved in. CNN questions Iran’s Foreign Ministry spokesperson in Tehran as a US fighter jet is brought down by friendly fire. A top medical group tries to clear up confusion over what qualifies as a measles death. And we’ll tell you who was – and wasn’t – nominated for Golden Globes this year.&amp;nbsp;
-Learn more about your ad choices. Visit podcastchoices.com/adchoices</itunes:summary>
-      <content:encoded>
-        <![CDATA[<p>President Donald Trump has promised taxpayers wouldn’t be on the hook for renovation projects around Washington, DC – and instead the funds are coming from an unexpected source: legal settlements. In a first-of-its-kind trial, a US special forces soldier will appear in court for allegedly betting on an operation he was involved in. CNN questions Iran’s Foreign Ministry spokesperson in Tehran as a US fighter jet is brought down by friendly fire. A top medical group tries to clear up confusion over what qualifies as a measles death. And we’ll tell you who was – and wasn’t – nominated for Golden Globes this year.&nbsp;</p><p> </p><p>Learn more about your ad choices. Visit <a href="https://podcastchoices.com/adchoices">podcastchoices.com/adchoices</a></p>]]>
-      </content:encoded>
-      <itunes:duration>496</itunes:duration>
-      <guid isPermaLink="false"><![CDATA[a9e93c54-b04d-11f0-b754-77bad0d27628]]></guid>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY2204320010.mp3" length="0" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Massive Tornado Rips Through Arkansas</title>
-      <description>Israel's Opposition leader Gadi Eisenkot says he’s formed a new government. The U.S. military now says friendly fire is what brought down an American fighter jet near the Strait of Hormuz. Dozens injured after suspected tornado rips through Arkansas. Democratic Leader Chuck Schumer will retire from Senate in 2028. And the College Football Playoff bracket is set! 
-Learn more about your ad choices. Visit podcastchoices.com/adchoices</description>
-      <pubDate>Mon, 07 Dec 2026 12:13:00 -0000</pubDate>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:author>CNN Podcasts</itunes:author>
-      <itunes:subtitle/>
-      <itunes:summary>Israel's Opposition leader Gadi Eisenkot says he’s formed a new government. The U.S. military now says friendly fire is what brought down an American fighter jet near the Strait of Hormuz. Dozens injured after suspected tornado rips through Arkansas. Democratic Leader Chuck Schumer will retire from Senate in 2028. And the College Football Playoff bracket is set! 
-Learn more about your ad choices. Visit podcastchoices.com/adchoices</itunes:summary>
-      <content:encoded>
-        <![CDATA[<p>Israel's Opposition leader Gadi Eisenkot says he’s formed a new government. The U.S. military now says friendly fire is what brought down an American fighter jet near the Strait of Hormuz. Dozens injured after suspected tornado rips through Arkansas. Democratic Leader Chuck Schumer will retire from Senate in 2028. And the College Football Playoff bracket is set! </p><p> </p><p>Learn more about your ad choices. Visit <a href="https://podcastchoices.com/adchoices">podcastchoices.com/adchoices</a></p>]]>
-      </content:encoded>
-      <itunes:duration>482</itunes:duration>
-      <guid isPermaLink="false"><![CDATA[04a51686-b04e-11f0-adaa-9706576fef5f]]></guid>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY7029437430.mp3" length="0" type="audio/mpeg"/>
     </item>
 </channel>
 </rss>
