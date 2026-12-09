@@ -8,7 +8,7 @@
     <copyright>2026 Fox News Network, LLC</copyright>
     <description>The FOX News Rundown&amp;nbsp;is your daily news podcast for making sense of the big issues directly impacting your life. Go beyond the headlines every morning and join some of FOX News’ most exceptional journalists—including FOX News Channel reporters Peter Doocy, Aishah Hasnie, Bill Melugin, Alex Hogan, Lucas Tomlinson and Jacqui Heinrich and FOX News Radio reporters Dave Anthony, Jessica Rosenthal, Lisa Brady, and Gurnal Scott - as they tap into the global reporting resources of FOX News and get unparalleled political analysis and exclusive insight from top newsmakers. The Rundown offers a sharp contrast of perspectives you won’t hear anywhere else, and a daily commentary you can't miss, we deliver the full picture of the day's biggest events.</description>
     <image>
-      <url>https://megaphone-images.spotifycdn.com/podcasts/64a96b1e-7938-11ec-b16c-2bd90dc64bad/image/35d94d3527bb2ef614f0f5572bb97c1d.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</url>
+      <url>https://megaphone-images.spotifycdn.com/podcasts/64a96b1e-7938-11ec-b16c-2bd90dc64bad/image/35d94d3527bb2ef614f0f5572bb97c1d.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</url>
       <title>The Fox News Rundown</title>
       <link>https://radio.foxnews.com/podcast/fox-news-rundown/</link>
     </image>
@@ -26,11 +26,35 @@
       <itunes:name>FOX News Podcasts</itunes:name>
       <itunes:email>podcasts@fox.com </itunes:email>
     </itunes:owner>
-    <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/64a96b1e-7938-11ec-b16c-2bd90dc64bad/image/35d94d3527bb2ef614f0f5572bb97c1d.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"/>
+    <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/64a96b1e-7938-11ec-b16c-2bd90dc64bad/image/35d94d3527bb2ef614f0f5572bb97c1d.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"/>
     <itunes:category text="News">
       <itunes:category text="Politics"/>
       <itunes:category text="Daily News"/>
     </itunes:category>
+    <item>
+      <title>What the Rise of AOC Says About Today’s Political Landscape</title>
+      <description>Senate Minority Leader Chuck Schumer (D-NY) has announced that he will retire at the end of his term, and Congresswoman Alexandria Ocasio-Cortez (D-NY) says she is running to fill his seat in the U.S. Senate. Both announcements are raising questions about what the future of New York and national politics will look like.
+
+FOX’s Eben Brown speaks with former Republican New York City Council Member Joe Borelli about whether Rep. Ocasio-Cortez’s platform can win over voters outside the Big Apple and whether it is her race to lose.
+Learn more about your ad choices. Visit podcastchoices.com/adchoices</description>
+      <pubDate>Tue, 08 Dec 2026 23:00:00 -0000</pubDate>
+      <media:restriction relationship="deny" type="country">AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE GB CN RU BR NK IR CU VE SY</media:restriction>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>FOX News Podcasts</itunes:author>
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d5f2abf6-89db-11f1-9ad9-7f28f4e99f6a/image/be44c82e6c97adc42394a0ea9c360aef.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"/>
+      <itunes:subtitle/>
+      <itunes:summary>Senate Minority Leader Chuck Schumer (D-NY) has announced that he will retire at the end of his term, and Congresswoman Alexandria Ocasio-Cortez (D-NY) says she is running to fill his seat in the U.S. Senate. Both announcements are raising questions about what the future of New York and national politics will look like.
+
+FOX’s Eben Brown speaks with former Republican New York City Council Member Joe Borelli about whether Rep. Ocasio-Cortez’s platform can win over voters outside the Big Apple and whether it is her race to lose.
+Learn more about your ad choices. Visit podcastchoices.com/adchoices</itunes:summary>
+      <content:encoded>
+        <![CDATA[<p>Senate Minority Leader Chuck Schumer (D-NY) has announced that he will retire at the end of his term, and Congresswoman Alexandria Ocasio-Cortez (D-NY) says she is running to fill his seat in the U.S. Senate. Both announcements are raising questions about what the future of New York and national politics will look like.</p>
+<p><br>FOX’s Eben Brown speaks with former Republican New York City Council Member Joe Borelli about whether Rep. Ocasio-Cortez’s platform can win over voters outside the Big Apple and whether it is her race to lose.</p><p> </p><p>Learn more about your ad choices. Visit <a href="https://podcastchoices.com/adchoices">podcastchoices.com/adchoices</a></p>]]>
+      </content:encoded>
+      <itunes:duration>1168</itunes:duration>
+      <guid isPermaLink="false"><![CDATA[d5f2abf6-89db-11f1-9ad9-7f28f4e99f6a]]></guid>
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/FOXM8632864730.mp3" length="0" type="audio/mpeg"/>
+    </item>
     <item>
       <title>Shot 7 Times at Fort Hood: A Survivor on “Closure” After the Shooter’s Execution</title>
       <description>Seventeen years after the deadly 2009 shooting at Fort Hood, Army Major Nidal Hasan was executed by firing squad — the first U.S. military execution in decades. Retired Army Staff Sergeant Alonzo Lunsford, who survived being shot multiple times during the attack, was present at Fort Hood to witness the execution. He joins The Rundown to describe what it was like surviving the attack, the somber atmosphere as Hasan was put to death, and what “closure” looks like for survivors and victims’ families nearly two decades later.
@@ -49,7 +73,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <media:restriction relationship="deny" type="country">AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE GB CN RU BR NK IR CU VE SY</media:restriction>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>FOX News Podcasts</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/3d578c94-89dc-11f1-a0b9-1bb56ffacbd3/image/154a2699a1bda22da5d52805af92ae48.png?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"/>
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/3d578c94-89dc-11f1-a0b9-1bb56ffacbd3/image/154a2699a1bda22da5d52805af92ae48.png?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"/>
       <itunes:subtitle/>
       <itunes:summary>Seventeen years after the deadly 2009 shooting at Fort Hood, Army Major Nidal Hasan was executed by firing squad — the first U.S. military execution in decades. Retired Army Staff Sergeant Alonzo Lunsford, who survived being shot multiple times during the attack, was present at Fort Hood to witness the execution. He joins The Rundown to describe what it was like surviving the attack, the somber atmosphere as Hasan was put to death, and what “closure” looks like for survivors and victims’ families nearly two decades later.
 
@@ -84,7 +108,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <media:restriction relationship="deny" type="country">AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE GB CN RU BR NK IR CU VE SY</media:restriction>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>FOX News Podcasts</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d72cf4c2-89db-11f1-9ad9-77438ff968a6/image/0218bf91726e5615d3669155454c274e.png?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"/>
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d72cf4c2-89db-11f1-9ad9-77438ff968a6/image/0218bf91726e5615d3669155454c274e.png?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"/>
       <itunes:subtitle/>
       <itunes:summary>Could this week mark the end of Prime Minister Benjamin Netanyahu’s time in office? Israeli opposition leader Gadi Eisenkot says he has secured enough Knesset support to form a new government. Replacing Netanyahu, however, requires balancing a fragile coalition of competing political factions—from ultra-Orthodox Jewish parties pushing to maintain military draft exemptions to Israeli Arab parties that remain deeply critical of the Israeli state. Foreign affairs journalist and Middle East analyst Neria Kraus joins Eben Brown on the FOX News Rundown: Evening Edition to break down whether this unlikely alliance can hold together—and what comes next for Israel.
 Learn more about your ad choices. Visit podcastchoices.com/adchoices</itunes:summary>
@@ -118,7 +142,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <media:restriction relationship="deny" type="country">AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE GB CN RU BR NK IR CU VE SY</media:restriction>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>FOX News Podcasts</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/3e9d4062-89dc-11f1-a0b9-d7f0dba2bd18/image/8d63073bac1850fced0e07e3ef3bc435.png?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"/>
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/3e9d4062-89dc-11f1-a0b9-d7f0dba2bd18/image/8d63073bac1850fced0e07e3ef3bc435.png?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"/>
       <itunes:subtitle/>
       <itunes:summary>Is American AI dominance hanging in the balance? Congressman Jay Obernolte (R-CA), a leading voice on AI policy in Congress, joins the Rundown to unpack the growing competition with China, Nvidia CEO Jensen Huang’s recent Capitol Hill grilling and the national security risks of advanced AI chips. Rep. Obernolte also weighs in on the historic Fort Hood execution and Chuck Schumer’s 2028 retirement.&amp;nbsp;
 
@@ -170,7 +194,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <media:restriction relationship="deny" type="country">AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE GB CN RU BR NK IR CU VE SY</media:restriction>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>FOX News Podcasts</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d7ae1ec6-89db-11f1-9ad9-1faa02afcbcf/image/e3123d935784884c37504de1c3184e86.png?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"/>
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d7ae1ec6-89db-11f1-9ad9-1faa02afcbcf/image/e3123d935784884c37504de1c3184e86.png?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"/>
       <itunes:subtitle/>
       <itunes:summary>The holiday season is also peak season for fraud—especially cyber scams. With rapid advances in technology, including artificial intelligence, scammers have more tools than ever to prey on unsuspecting targets.
 
@@ -201,7 +225,7 @@ Learn more about your ad choices. Visit podcastchoices.com/adchoices</descriptio
       <media:restriction relationship="deny" type="country">AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE GB CN RU BR NK IR CU VE SY</media:restriction>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>FOX News Podcasts</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/6d0002b0-f033-11f1-a58f-b71d559250e9/image/0b03567506e1b600bfc5251543df8401.png?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"/>
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/6d0002b0-f033-11f1-a58f-b71d559250e9/image/0b03567506e1b600bfc5251543df8401.png?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"/>
       <itunes:subtitle></itunes:subtitle>
       <itunes:summary>Following a contested race for Senate Majority Leader, Democrats are rallying around a message of “economic populism” with a Middle-America focus ahead of the new Congress. The Five co-host Jessica Tarlov joins Jessica Rosenthal to analyze the Democrats new approach to politics, the potential areas for bipartisan cooperation with President Trump, and what their leadership votes signal for 2028 hopefuls. Tarlov also shares strategies for bridging political divides without losing friendships from her new book, I Disagree.
 
@@ -217,49 +241,6 @@ Later, billions of dollars in government and corporate seed money for  children�
       <itunes:duration>1903</itunes:duration>
       <guid isPermaLink="false"><![CDATA[6d0002b0-f033-11f1-a58f-b71d559250e9]]></guid>
       <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/FOXM9757607957.mp3" length="0" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Aviation Meltdown—Fixing America’s Aging Air Traffic System</title>
-      <description>For nearly five hours on November 13th, the nation’s airspace ground to a halt—stranding more than a million passengers and canceling thousands of flights in the longest nationwide ground stop since 9/11.
-
-While investigators say a routine fiber-optic upgrade in Arkansas triggered a router incompatibility that overwhelmed a majority of the country’s air traffic centers, major questions remain about what went wrong and how to prevent the next stoppage. Transportation Secretary Sean Duffy testified twice on Capitol Hill this week about the incident, emphasizing that the FAA’s technology is in urgent need of modernization and urging Congress to approve a $50 billion funding request to overhaul the system.
-
-Earlier this week, former FAA Senior Executive Michael O’Donnell joined FOX News’ Alex Hogan on The FOX News Rundown to break down the hearings, what went wrong last month, and what needs to be done long-term to fix the vulnerabilities at America’s airports. He also weighed in on how a potential government shutdown this week could create fresh headaches for holiday travelers and stall efforts to upgrade the nation's aviation systems.
-
-
-We made some edits for time, but we thought you might want to hear more. So, on today's FOX News Rundown, you'll here all of our coverstain with avaition expert Michael O'Donnell. 
-
-
-Learn more about your ad choices. Visit podcastchoices.com/adchoices</description>
-      <pubDate>Sat, 05 Dec 2026 23:00:00 -0000</pubDate>
-      <media:restriction relationship="deny" type="country">AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE GB CN RU BR NK IR CU VE SY</media:restriction>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:author>FOX News Podcasts</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/d2dc6bf0-89db-11f1-9ad9-0f8065b788e0/image/4f1b8a4ac0255f3010f7bf018e5d261e.png?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"/>
-      <itunes:subtitle/>
-      <itunes:summary>For nearly five hours on November 13th, the nation’s airspace ground to a halt—stranding more than a million passengers and canceling thousands of flights in the longest nationwide ground stop since 9/11.
-
-While investigators say a routine fiber-optic upgrade in Arkansas triggered a router incompatibility that overwhelmed a majority of the country’s air traffic centers, major questions remain about what went wrong and how to prevent the next stoppage. Transportation Secretary Sean Duffy testified twice on Capitol Hill this week about the incident, emphasizing that the FAA’s technology is in urgent need of modernization and urging Congress to approve a $50 billion funding request to overhaul the system.
-
-Earlier this week, former FAA Senior Executive Michael O’Donnell joined FOX News’ Alex Hogan on The FOX News Rundown to break down the hearings, what went wrong last month, and what needs to be done long-term to fix the vulnerabilities at America’s airports. He also weighed in on how a potential government shutdown this week could create fresh headaches for holiday travelers and stall efforts to upgrade the nation's aviation systems.
-
-
-We made some edits for time, but we thought you might want to hear more. So, on today's FOX News Rundown, you'll here all of our coverstain with avaition expert Michael O'Donnell. 
-
-
-Learn more about your ad choices. Visit podcastchoices.com/adchoices</itunes:summary>
-      <content:encoded>
-        <![CDATA[<p>For nearly five hours on November 13th, the nation’s airspace ground to a halt—stranding more than a million passengers and canceling thousands of flights in the longest nationwide ground stop since 9/11.</p>
-<p>While investigators say a routine fiber-optic upgrade in Arkansas triggered a router incompatibility that overwhelmed a majority of the country’s air traffic centers, major questions remain about what went wrong and how to prevent the next stoppage. Transportation Secretary Sean Duffy testified twice on Capitol Hill this week about the incident, emphasizing that the FAA’s technology is in urgent need of modernization and urging Congress to approve a $50 billion funding request to overhaul the system.</p>
-<p>Earlier this week, former FAA Senior Executive Michael O’Donnell joined FOX News’ Alex Hogan on The FOX News Rundown to break down the hearings, what went wrong last month, and what needs to be done long-term to fix the vulnerabilities at America’s airports. He also weighed in on how a potential government shutdown this week could create fresh headaches for holiday travelers and stall efforts to upgrade the nation's aviation systems.</p>
-<p>
-We made some edits for time, but we thought you might want to hear more. So, on today's FOX News Rundown, you'll here all of our coverstain with avaition expert Michael O'Donnell. 
-
-</p><p> </p><p>Learn more about your ad choices. Visit <a href="https://podcastchoices.com/adchoices">podcastchoices.com/adchoices</a></p>]]>
-      </content:encoded>
-      <itunes:duration>1670</itunes:duration>
-      <guid isPermaLink="false"><![CDATA[d2dc6bf0-89db-11f1-9ad9-0f8065b788e0]]></guid>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/FOXM9129279735.mp3" length="0" type="audio/mpeg"/>
     </item>
 </channel>
 </rss>

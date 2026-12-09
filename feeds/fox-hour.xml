@@ -8,7 +8,7 @@
     <copyright>2022 Fox News Network, LLC</copyright>
     <description>The latest news from the fastest growing radio news network, FOX News Radio. Listen to the power of FOX News on radio! Updated hourly!</description>
     <image>
-      <url>https://megaphone-images.spotifycdn.com/podcasts/34e4744e-0b35-11ec-9752-eb760e0dd74c/image/hourlynews.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</url>
+      <url>https://megaphone-images.spotifycdn.com/podcasts/34e4744e-0b35-11ec-9752-eb760e0dd74c/image/hourlynews.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</url>
       <title>Fox News Hourly Update</title>
       <link>https://radio.foxnews.com/podcast/5-minute-newscast/</link>
     </image>
@@ -24,28 +24,28 @@
       <itunes:name>FOX News Podcasts</itunes:name>
       <itunes:email>podcasts@fox.com </itunes:email>
     </itunes:owner>
-    <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/34e4744e-0b35-11ec-9752-eb760e0dd74c/image/hourlynews.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"/>
+    <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/34e4744e-0b35-11ec-9752-eb760e0dd74c/image/hourlynews.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"/>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
       <itunes:category text="Sports News"/>
     </itunes:category>
     <item>
-      <title>4PM ET 12/08/2026 Newscast</title>
-      <description>4PM ET 12/08/2026 Newscast
+      <title>12AM ET 12/09/2026 Newscast</title>
+      <description>12AM ET 12/09/2026 Newscast
 Learn more about your ad choices. Visit podcastchoices.com/adchoices</description>
-      <pubDate>Tue, 08 Dec 2026 20:06:00 -0000</pubDate>
+      <pubDate>Wed, 09 Dec 2026 04:06:00 -0000</pubDate>
       <media:restriction relationship="deny" type="country">AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE GB CN RU BR NK IR CU VE SY</media:restriction>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>FOX News Podcasts</itunes:author>
-      <itunes:subtitle>4PM ET 12/08/2026 Newscast</itunes:subtitle>
-      <itunes:summary>4PM ET 12/08/2026 Newscast
+      <itunes:subtitle>12AM ET 12/09/2026 Newscast</itunes:subtitle>
+      <itunes:summary>12AM ET 12/09/2026 Newscast
 Learn more about your ad choices. Visit podcastchoices.com/adchoices</itunes:summary>
       <content:encoded>
-        <![CDATA[4PM ET 12/08/2026 Newscast<p> </p><p>Learn more about your ad choices. Visit <a href="https://podcastchoices.com/adchoices">podcastchoices.com/adchoices</a></p>]]>
+        <![CDATA[12AM ET 12/09/2026 Newscast<p> </p><p>Learn more about your ad choices. Visit <a href="https://podcastchoices.com/adchoices">podcastchoices.com/adchoices</a></p>]]>
       </content:encoded>
       <itunes:duration>313</itunes:duration>
-      <guid isPermaLink="false"><![CDATA[aa2e0d42-f34b-11f1-83e8-4fe7060e5e72]]></guid>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/FOXM9030634994.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false"><![CDATA[b862d3e6-f38e-11f1-a6b5-db05f4c81531]]></guid>
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/FOXM5865794583.mp3" length="0" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
