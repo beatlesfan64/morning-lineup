@@ -30,22 +30,22 @@
       <itunes:category text="Sports News"/>
     </itunes:category>
     <item>
-      <title>3PM ET 12/09/2026 Newscast</title>
-      <description>3PM ET 12/09/2026 Newscast
+      <title>7PM ET 12/09/2026 Newscast</title>
+      <description>7PM ET 12/09/2026 Newscast
 Learn more about your ad choices. Visit podcastchoices.com/adchoices</description>
-      <pubDate>Wed, 09 Dec 2026 19:06:00 -0000</pubDate>
+      <pubDate>Wed, 09 Dec 2026 23:06:00 -0000</pubDate>
       <media:restriction relationship="deny" type="country">AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE GB CN RU BR NK IR CU VE SY</media:restriction>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>FOX News Podcasts</itunes:author>
-      <itunes:subtitle>3PM ET 12/09/2026 Newscast</itunes:subtitle>
-      <itunes:summary>3PM ET 12/09/2026 Newscast
+      <itunes:subtitle>7PM ET 12/09/2026 Newscast</itunes:subtitle>
+      <itunes:summary>7PM ET 12/09/2026 Newscast
 Learn more about your ad choices. Visit podcastchoices.com/adchoices</itunes:summary>
       <content:encoded>
-        <![CDATA[3PM ET 12/09/2026 Newscast<p> </p><p>Learn more about your ad choices. Visit <a href="https://podcastchoices.com/adchoices">podcastchoices.com/adchoices</a></p>]]>
+        <![CDATA[7PM ET 12/09/2026 Newscast<p> </p><p>Learn more about your ad choices. Visit <a href="https://podcastchoices.com/adchoices">podcastchoices.com/adchoices</a></p>]]>
       </content:encoded>
       <itunes:duration>313</itunes:duration>
-      <guid isPermaLink="false"><![CDATA[72e23bee-f40c-11f1-98f0-a72bb5a74a3c]]></guid>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/FOXM4981631749.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false"><![CDATA[f9ba3d26-f42d-11f1-876c-6f002ac02bed]]></guid>
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/FOXM2079151074.mp3" length="0" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
