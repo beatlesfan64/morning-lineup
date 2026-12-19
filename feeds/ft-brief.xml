@@ -23,7 +23,7 @@
 		<acast:showId>73fe3ede-5c5c-4850-96a8-30db8dbae8bf</acast:showId>
 		<acast:showUrl>ftnewsbriefing</acast:showUrl>
 		<acast:signature key="EXAMPLE" algorithm="aes-256-cbc"><![CDATA[wbG1Z7+6h9QOi+CR1Dv0uQ==]]></acast:signature>
-		<acast:settings><![CDATA[FYjHyZbXWHZ7gmX8Pp1rmU13c0otUap75NIyVufnZVBoBcFwz3Y0zGA/pFjpP70+3oZt3+5O3uX8mfQZWzV35Kby8OfdHfDJlQAYxij1gc2aB7htSwc6xdkceMgHzZ2wOMuMij8hHsZBuPWQ4UMDGXIBy/ZSIiC9aK097clr/vk=]]></acast:settings>
+		<acast:settings><![CDATA[FYjHyZbXWHZ7gmX8Pp1rmU13c0otUap75NIyVufnZVBoBcFwz3Y0zGA/pFjpP70+3oZt3+5O3uX8mfQZWzV35Kby8OfdHfDJlQAYxij1gc2aB7htSwc6xdkceMgHzZ2wuakNLWZHueN6aNZaON7l/pNbeKrmm/EJdPDS4my1gAFkHAWPV0jmldQctajDt0NX]]></acast:settings>
         <acast:network id="d6af8ecd-e285-4ca7-adb2-d4af4c42e079" slug="ft"><![CDATA[The Financial Times Limited]]></acast:network>
 		<acast:importedFeed>https://rss.acast.com/ftnewsbriefing</acast:importedFeed>
 		<itunes:type>episodic</itunes:type>
